@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zaruri &amp; Boabe | Board Game Tavern &amp; Coffee in Cluj-Napoca</title>
+  <meta name="description" content="Zaruri &amp; Boabe is a fantasy-themed board game tavern and coffee shop in Cluj-Napoca. 420+ games, campaign nights, potions (coffee) brewed daily and a shop for your next adventure.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Collapsible navigation bar with logo and hamburger menu -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <img src="logo.svg" alt="Zaruri &amp; Boabe d20 logo" width="40" height="40">
+        <span>Zaruri <span class="amp">&amp;</span> Boabe</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#tavern">The Tavern</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quests">Quests</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tales">Tales</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="btn btn-gold ms-lg-3 mt-2 mt-lg-0" href="#visit"><i class="bi bi-dice-5 me-1"></i>Reserve a table</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. Carousel / slider (photos from Unsplash, credited in the footer) -->
+  <header id="home">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5500">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" style="background-image:url('https://images.unsplash.com/photo-1549056572-75914d5d5fd4?auto=format&amp;fit=crop&amp;w=1600&amp;q=60')">
+          <div class="container hero-text">
+            <p class="eyebrow">Board game tavern &amp; coffee, Cluj-Napoca</p>
+            <h1>Every legend begins at a table.</h1>
+            <p class="lead">Over 400 board games, campaign nights with real Game Masters and coffee strong enough to wake a sleeping dragon.</p>
+            <a href="#visit" class="btn btn-gold btn-lg">Reserve your table</a>
+          </div>
+        </div>
+        <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1576316840262-0eb956562081?auto=format&amp;fit=crop&amp;w=1600&amp;q=60')">
+          <div class="container hero-text">
+            <p class="eyebrow">The Potion Bar</p>
+            <h2>Potions brewed fresh every morning.</h2>
+            <p class="lead">Our "potions" are specialty coffees, teas and lemonades. Restores focus, +2 to all rolls. Side effects may include staying for one more game.</p>
+            <a href="#tavern" class="btn btn-gold btn-lg">See the tavern</a>
+          </div>
+        </div>
+        <div class="carousel-item" style="background-image:url('https://images.unsplash.com/photo-1529981188441-8a2e6fe30103?auto=format&amp;fit=crop&amp;w=1600&amp;q=60')">
+          <div class="container hero-text">
+            <p class="eyebrow">Fellowship Night, every Thursday</p>
+            <h2>Your party is waiting for you.</h2>
+            <p class="lead">Come alone and we will find you a party. Beginners, veterans and curious wanderers all welcome.</p>
+            <a href="#quests" class="btn btn-gold btn-lg">Join a quest</a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Optional: counters -->
+    <section class="counters py-5">
+      <div class="container">
+        <div class="row text-center g-4">
+          <div class="col-6 col-md-3"><i class="bi bi-box-seam"></i><span class="counter" data-target="420">0</span><p>Games in the vault</p></div>
+          <div class="col-6 col-md-3"><i class="bi bi-people"></i><span class="counter" data-target="60">0</span><p>Seats at our tables</p></div>
+          <div class="col-6 col-md-3"><i class="bi bi-map"></i><span class="counter" data-target="150">0</span><p>Quests completed</p></div>
+          <div class="col-6 col-md-3"><i class="bi bi-cup-hot"></i><span class="counter" data-target="9000">0</span><p>Potions served</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Tavern Menu & Price Board + Feature Strip -->
+    <section id="tavern" class="py-5">
+      <div class="container">
+        <div class="section-title">
+          <p class="eyebrow">The Tavern</p>
+          <h2>What awaits inside</h2>
+          <p>A specialty coffee bar, a 420-game vault and a merchant's corner under one enchanted roof.</p>
+        </div>
+
+        <!-- Two-Column Menu & Price Board -->
+        <div class="row g-4 g-lg-5">
+          <!-- Left Column: Table Passes & Quests -->
+          <div class="col-lg-6">
+            <div class="menu-board h-100">
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <i class="bi bi-dice-6 menu-header-icon" aria-hidden="true"></i>
+                <h3 class="h5 mb-0">Table Passes &amp; Quests</h3>
+              </div>
+              <ul class="list-unstyled menu-list mb-0">
+                <li class="menu-item">
+                  <div class="d-flex align-items-baseline gap-2">
+                    <span class="menu-name">Adventurer's Day Pass</span>
+                    <span class="menu-dots" aria-hidden="true"></span>
+                    <span class="menu-price">15 lei</span>
+                  </div>
+                  <p class="menu-desc">Unlimited access to over 400 board games for your entire visit.</p>
+                </li>
+                <li class="menu-item">
+                  <div class="d-flex align-items-baseline gap-2">
+                    <span class="menu-name">Apprentice Pass (Mon–Wed)</span>
+                    <span class="menu-dots" aria-hidden="true"></span>
+                    <span class="menu-price">10 lei</span>
+                  </div>
+                  <p class="menu-desc">Full vault access for students—just show your valid student card.</p>
+                </li>
+                <li class="menu-item">
+                  <div class="d-flex align-items-baseline gap-2">
+                    <span class="menu-name">GM-Led Campaign Night</span>
+                    <span class="menu-dots" aria-hidden="true"></span>
+                    <span class="menu-price">35 lei</span>
+                  </div>
+                  <p class="menu-desc">Tabletop RPG one-shots with dice, character sheets and story provided.</p>
+                </li>
+                <li class="menu-item">
+                  <div class="d-flex align-items-baseline gap-2">
+                    <span class="menu-name">Monthly Tournament Entry</span>
+                    <span class="menu-dots" aria-hidden="true"></span>
+                    <span class="menu-price">25 lei</span>
+                  </div>
+                  <p class="menu-desc">Catan, Ticket to Ride, TCG &amp; chess trials with prizes and Wall of Champions glory.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Column: The Potion Bar & Bakery -->
+          <div class="col-lg-6">
+            <div class="menu-board h-100">
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <i class="bi bi-cup-hot menu-header-icon" aria-hidden="true"></i>
+                <h3 class="h5 mb-0">The Potion Bar &amp; Bakery</h3>
+              </div>
+              <ul class="list-unstyled menu-list mb-0">
+                <li class="menu-item">
+                  <div class="d-flex align-items-baseline gap-2">
+                    <span class="menu-name">Dragon's Breath Latte</span>
+                    <span class="menu-dots" aria-hidden="true"></span>
+                    <span class="menu-price">16 lei</span>
+                  </div>
+                  <p class="menu-desc">Double espresso, velvety steamed milk and spiced cinnamon infusion.</p>
+                </li>
+                <li class="menu-item">
+                  <div class="d-flex align-items-baseline gap-2">
+                    <span class="menu-name">Mana Potion (V60 Pour-Over)</span>
+                    <span class="menu-dots" aria-hidden="true"></span>
+                    <span class="menu-price">18 lei</span>
+                  </div>
+                  <p class="menu-desc">Single-origin specialty roast brewed to order. Restores focus, +2 to all rolls.</p>
+                </li>
+                <li class="menu-item">
+                  <div class="d-flex align-items-baseline gap-2">
+                    <span class="menu-name">Elven Herbal Elixir</span>
+                    <span class="menu-dots" aria-hidden="true"></span>
+                    <span class="menu-price">14 lei</span>
+                  </div>
+                  <p class="menu-desc">Loose-leaf botanical tea blends or house-made elderflower lemonade.</p>
+                </li>
+                <li class="menu-item">
+                  <div class="d-flex align-items-baseline gap-2">
+                    <span class="menu-name">Tavern Hearth Slice</span>
+                    <span class="menu-dots" aria-hidden="true"></span>
+                    <span class="menu-price">15 lei</span>
+                  </div>
+                  <p class="menu-desc">Homemade cakes and sweet pastries baked fresh every morning.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature Strip -->
+        <div class="feature-strip row g-4 mt-4 pt-4">
+          <div class="col-md-4 d-flex gap-3">
+            <i class="bi bi-bag-heart strip-icon" aria-hidden="true"></i>
+            <div>
+              <h3 class="h6 mb-1">The Merchant's Shop</h3>
+              <p class="mb-0">Take home your own copy of any game you love, plus dice sets, sleeves and miniatures. Guild members get 10% off.</p>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex gap-3">
+            <i class="bi bi-shield-shaded strip-icon" aria-hidden="true"></i>
+            <div>
+              <h3 class="h6 mb-1">Private Guild Hall</h3>
+              <p class="mb-0">Reserve our back room for birthdays, team building or student society nights—comfortable seating for up to 20 heroes.</p>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex gap-3">
+            <i class="bi bi-stars strip-icon" aria-hidden="true"></i>
+            <div>
+              <h3 class="h6 mb-1">Table-Side Potion Service</h3>
+              <p class="mb-0">Order specialty coffees and fresh cakes straight to your table without pausing your turn or risking character sheets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Features section with optional countdown -->
+    <section id="quests" class="features py-5">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <p class="eyebrow">Why adventurers return</p>
+            <h2>No rulebook reading required</h2>
+            <p>Our Game Masters choose the right game for your party and teach it at your table in five minutes. You just roll the dice.</p>
+            <div class="next-night mt-4">
+              <p class="mb-1 small text-uppercase fw-bold"><i class="bi bi-hourglass-split me-1"></i>Next Fellowship Night begins in</p>
+              <div id="countdown" class="countdown" aria-live="polite">Thursday, 18:00</div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-4">
+              <div class="col-sm-6 feature"><i class="bi bi-magic"></i><h3 class="h6">Game Masters on duty</h3><p>Friendly staff who know every box in the vault and love teaching new players.</p></div>
+              <div class="col-sm-6 feature"><i class="bi bi-flag"></i><h3 class="h6">Open tables</h3><p>Sit at a table with a gold banner and anyone can join. The easiest way to make friends in Cluj.</p></div>
+              <div class="col-sm-6 feature"><i class="bi bi-mortarboard"></i><h3 class="h6">Apprentice pass</h3><p>Students play for 10 lei from Monday to Wednesday. Just show your student card.</p></div>
+              <div class="col-sm-6 feature"><i class="bi bi-translate"></i><h3 class="h6">Two common tongues</h3><p>Games and staff in Romanian and English, so international students feel at home.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Photo / media gallery (Unsplash photos, credited in the footer) -->
+    <section id="gallery" class="py-5">
+      <div class="container">
+        <div class="section-title">
+          <p class="eyebrow">Gallery</p>
+          <h2>Glimpses from the tavern</h2>
+          <p>Click any picture to see it larger.</p>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-lg-4"><button class="gallery-item" data-bs-toggle="modal" data-bs-target="#lightbox" data-caption="Metal dice for campaign nights" data-full="https://images.unsplash.com/photo-1650024520226-b63a33baff60?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"><img src="https://images.unsplash.com/photo-1650024520226-b63a33baff60?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=60" alt="A group of metal polyhedral dice" loading="lazy" width="800" height="600"><span>Dice of power</span></button></div>
+          <div class="col-6 col-lg-4"><button class="gallery-item" data-bs-toggle="modal" data-bs-target="#lightbox" data-caption="Miniatures ready for battle" data-full="https://images.unsplash.com/photo-1549056630-ee2626bb5ad5?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"><img src="https://images.unsplash.com/photo-1549056630-ee2626bb5ad5?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=60" alt="Fantasy action figures on a table" loading="lazy" width="800" height="600"><span>Miniatures</span></button></div>
+          <div class="col-6 col-lg-4"><button class="gallery-item" data-bs-toggle="modal" data-bs-target="#lightbox" data-caption="A potion being brewed at the bar" data-full="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=60" alt="Barista pouring latte art" loading="lazy" width="800" height="600"><span>Potion bar</span></button></div>
+          <div class="col-6 col-lg-4"><button class="gallery-item" data-bs-toggle="modal" data-bs-target="#lightbox" data-caption="Pieces set for a classic strategy game" data-full="https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"><img src="https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=60" alt="Colourful game pieces and dice on a board" loading="lazy" width="800" height="600"><span>Strategy games</span></button></div>
+          <div class="col-6 col-lg-4"><button class="gallery-item" data-bs-toggle="modal" data-bs-target="#lightbox" data-caption="A rainbow of dice for every hero" data-full="https://images.unsplash.com/photo-1547638375-ebf04735d792?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"><img src="https://images.unsplash.com/photo-1547638375-ebf04735d792?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=60" alt="Six dice in different colours" loading="lazy" width="800" height="600"><span>Roll for initiative</span></button></div>
+          <div class="col-6 col-lg-4"><button class="gallery-item" data-bs-toggle="modal" data-bs-target="#lightbox" data-caption="Quiet tables for a long campaign" data-full="https://images.unsplash.com/photo-1562259934-6e09f6a89a98?auto=format&amp;fit=crop&amp;w=1400&amp;q=70"><img src="https://images.unsplash.com/photo-1562259934-6e09f6a89a98?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=60" alt="Cafe interior with chairs and tables" loading="lazy" width="800" height="600"><span>The great hall</span></button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Testimonials / Cards section -->
+    <section id="tales" class="testimonials py-5">
+      <div class="container">
+        <div class="section-title">
+          <p class="eyebrow">Tales from the tavern</p>
+          <h2>What fellow adventurers say</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <figure class="card quote h-100">
+              <div class="card-body d-flex flex-column justify-content-between p-0">
+                <div>
+                  <div class="stars" aria-label="5 out of 5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <blockquote>"I moved to Cluj for my master's and knew nobody. Three Fellowship Nights later I had a whole party of friends."</blockquote>
+                </div>
+                <figcaption><strong>Elena R.</strong><br>Level 3 Bard (and student)</figcaption>
+              </div>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="card quote h-100">
+              <div class="card-body d-flex flex-column justify-content-between p-0">
+                <div>
+                  <div class="stars" aria-label="5 out of 5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <blockquote>"The Game Master found the perfect game for my six-year-old and me. Best rainy Sunday quest we have had."</blockquote>
+                </div>
+                <figcaption><strong>Mihai T.</strong><br>Paladin of the weekend</figcaption>
+              </div>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="card quote h-100">
+              <div class="card-body d-flex flex-column justify-content-between p-0">
+                <div>
+                  <div class="stars" aria-label="5 out of 5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <blockquote>"Great coffee, a huge library and nobody rushes you. Our whole dev team now meets here every month."</blockquote>
+                </div>
+                <figcaption><strong>Andreea C.</strong><br>Guild leader at a local IT company</figcaption>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional: accordion -->
+    <section id="faq" class="py-5">
+      <div class="container narrow">
+        <div class="section-title">
+          <p class="eyebrow">Scroll of wisdom</p>
+          <h2>Before your first quest</h2>
+        </div>
+        <div class="accordion" id="faqList">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="true">How much does it cost to play?</button></h3>
+            <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqList"><div class="accordion-body">15 lei per person for unlimited play during your visit, or 10 lei with the Apprentice pass (student card, Monday to Wednesday). Food and drinks are paid separately.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">I have never played a tabletop RPG. Can I join a campaign night?</button></h3>
+            <div id="q2" class="accordion-collapse collapse data-bs-parent="#faqList"><div class="accordion-body">Yes, our beginner campaigns are made for first-timers. The Game Master helps you create a character and explains everything as the story goes.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">Do I need to reserve a table?</button></h3>
+            <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">On weekdays you can usually walk in. On Friday and Saturday evenings we recommend reserving, especially for parties of more than four.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">Can I bring my own game or dice?</button></h3>
+            <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">Of course. Bring your lucky dice and your favourite games. The table fee stays the same, and our Game Masters love learning new games.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5">Is it suitable for children?</button></h3>
+            <div id="q5" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">Absolutely. Our family shelf has games for ages four and up, and young adventurers under 12 play free with an adult.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit, with optional Google Maps embed -->
+    <section id="visit" class="visit py-5">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <p class="eyebrow">Find the tavern</p>
+            <h2>Reserve your seat at the table</h2>
+            <p>Send us a raven (or an email) with your name, the day, the time and the size of your party. We confirm every reservation within a few hours.</p>
+            <ul class="list-unstyled hours">
+              <li><span>Monday to Thursday</span><span>12:00 to 23:00</span></li>
+              <li><span>Friday and Saturday</span><span>12:00 to 01:00</span></li>
+              <li><span>Sunday</span><span>11:00 to 22:00</span></li>
+            </ul>
+            <a href="mailto:hello@zarurisiboabe.ro" class="btn btn-gold btn-lg mt-2"><i class="bi bi-envelope-paper me-2"></i>Send a raven</a>
+          </div>
+          <div class="col-lg-7">
+            <div class="ratio ratio-16x9 map">
+              <iframe src="https://maps.google.com/maps?q=Cluj-Napoca%2C%20Romania&amp;z=14&amp;output=embed" title="Map of Cluj-Napoca" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Footer with contact info and social media icon links -->
+  <footer class="pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <a class="navbar-brand d-flex align-items-center gap-2 mb-3" href="#home">
+            <img src="logo.svg" alt="" width="36" height="36"><span>Zaruri <span class="amp">&amp;</span> Boabe</span>
+          </a>
+          <p>A board game tavern and coffee shop for the Cluj-Napoca community. Good games, strong potions, great company.</p>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3 class="h6">Contact</h3>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-geo-alt me-2"></i>Cluj-Napoca, Romania</li>
+            <li><i class="bi bi-envelope me-2"></i><a href="mailto:hello@zarurisiboabe.ro">hello@zarurisiboabe.ro</a></li>
+            <li><i class="bi bi-clock me-2"></i>Open every day from 11:00</li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3 class="h6">Join the guild</h3>
+          <div class="social">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://discord.com/" target="_blank" rel="noopener" aria-label="Discord"><i class="bi bi-discord"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p class="small credits">Photos from <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a> under the Unsplash License, by
+        <a href="https://unsplash.com/photos/red-dragon-action-figure-on-table-X-A-LJVAhzk" target="_blank" rel="noopener">Clint Bustrillos</a>,
+        <a href="https://unsplash.com/photos/brown-cafe-3fDv4xwdFZs" target="_blank" rel="noopener">K. Mitch Hodge</a>,
+        <a href="https://unsplash.com/photos/photo-of-knight-riding-dragon-action-figure-hRwrvvZHk70" target="_blank" rel="noopener">Jack B</a>,
+        <a href="https://unsplash.com/photos/a-group-of-metal-dices-with-numbers-on-them-woE5Fc1HF1o" target="_blank" rel="noopener">Timothy Dykes</a>,
+        <a href="https://unsplash.com/photos/person-making-latte-art-nzyzAUsbV0M" target="_blank" rel="noopener">Fahmi Fakhrudin</a>,
+        <a href="https://unsplash.com/photos/game-pieces-and-dice-on-board-3WceTBlUoMs" target="_blank" rel="noopener">Nik Korba</a>,
+        <a href="https://unsplash.com/photos/six-assorted-color-dice-laNNTAth9vs" target="_blank" rel="noopener">Robert Coelho</a> and
+        <a href="https://unsplash.com/photos/chairs-near-tables-and-desk-kPHYuzqoaz0" target="_blank" rel="noopener">Theme Photos</a>.
+      </p>
+      <p class="small mb-0">&copy; 2026 Zaruri &amp; Boabe. A fictional tavern created for the Web Design course, FSPAC, Babes-Bolyai University.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox for the gallery -->
+  <div class="modal fade" id="lightbox" tabindex="-1" aria-label="Picture preview" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title h6" id="lightboxCaption"></h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <img id="lightboxImg" src="" alt="" class="img-fluid">
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
